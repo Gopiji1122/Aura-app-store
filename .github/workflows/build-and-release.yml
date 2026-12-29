@@ -73,9 +73,26 @@ jobs:
             exit 1
           fi
 
+          ALL_ALIASES=$(keytool -list -keystore release-key.jks -storepass "${{ secrets.KEY_STORE_PASSWORD }}" \
+            | grep -i "PrivateKeyEntry" \
+            | awk -F',' '{print $1}' | tr -d '\r' || true)
+
+          KEY_ALIAS=$(echo "$ALL_ALIASES" | grep -ix "${{ secrets.ALIAS }}" | head -n 1 || true)
+          if [ -z "$KEY_ALIAS" ]; then
+            KEY_ALIAS=$(echo "$ALL_ALIASES" | head -n 1)
+          fi
+
+          if [ -z "$KEY_ALIAS" ]; then
+            echo "Error: No PrivateKeyEntry found in release-key.jks!"
+            exit 1
+          fi
+
+          echo "Signing APK with detected keystore alias: $KEY_ALIAS"
+
           "$BUILD_TOOLS/zipalign" -v -p 4 "$RAW_APK" aligned.apk
           "$BUILD_TOOLS/apksigner" sign \
             --ks release-key.jks \
+            --ks-key-alias "$KEY_ALIAS" \
             --ks-pass "pass:${{ secrets.KEY_STORE_PASSWORD }}" \
             --key-pass "pass:${{ secrets.KEY_PASSWORD }}" \
             --out "${{ inputs.app_folder }}-release.apk" \
