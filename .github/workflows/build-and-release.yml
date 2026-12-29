@@ -76,7 +76,6 @@ jobs:
           "$BUILD_TOOLS/zipalign" -v -p 4 "$RAW_APK" aligned.apk
           "$BUILD_TOOLS/apksigner" sign \
             --ks release-key.jks \
-            --ks-key-alias "${{ secrets.ALIAS }}" \
             --ks-pass "pass:${{ secrets.KEY_STORE_PASSWORD }}" \
             --key-pass "pass:${{ secrets.KEY_PASSWORD }}" \
             --out "${{ inputs.app_folder }}-release.apk" \
