@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized Aura headphones silhouette in warm orange -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31,56 C31,37 41,28 54,28 C67,28 77,37 77,56"
+        android:strokeWidth="7.5"
+        android:strokeColor="#FF9100"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FF9100"
+        android:pathData="M29,51h8a5,5 0 0,1 5,5v16a5,5 0 0,1 -5,5h-8a7,7 0 0,1 -7,-7v-12a7,7 0 0,1 7,-7z" />
+    <path
+        android:fillColor="#FF9100"
+        android:pathData="M71,51h8a7,7 0 0,1 7,7v12a7,7 0 0,1 -7,7h-8a5,5 0 0,1 -5,-5v-16a5,5 0 0,1 5,-5z" />
+    <!-- Inner subtle soundwave dots -->
+    <path
+        android:fillColor="#FFB347"
+        android:pathData="M48,61v10M54,56v20M60,61v10"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FFB347"
+        android:strokeLineCap="round" />
+</vector>

@@ -9,6 +9,7 @@ on:
         type: choice
         options:
           - StudyTracker
+          - AuraMusicPlayer
           - AuraPDF
           - AuraAI
           - AuraAudio
@@ -21,9 +22,9 @@ on:
         required: true
         default: 'v1.0.0'
       release_notes:
-        description: 'What is new in this update?'
+        description: 'Release notes (optional)'
         required: false
-        default: 'Banking & UPI-safe release with performance improvements.'
+        default: 'Initial release.'
 
 jobs:
   build-and-publish:
@@ -45,7 +46,7 @@ jobs:
       - name: Verify App Folder Exists
         run: |
           if [ ! -d "./${{ inputs.app_folder }}" ]; then
-            echo "Error: Folder '${{ inputs.app_folder }}' not found in Aura-Source!"
+            echo "Error: Folder '${{ inputs.app_folder }}' not found in Aura-source!"
             exit 1
           fi
 
@@ -73,21 +74,16 @@ jobs:
             exit 1
           fi
 
-          ALL_ALIASES=$(keytool -list -keystore release-key.jks -storepass "${{ secrets.KEY_STORE_PASSWORD }}" \
-            | grep -i "PrivateKeyEntry" \
-            | awk -F',' '{print $1}' | tr -d '\r' || true)
-
-          KEY_ALIAS=$(echo "$ALL_ALIASES" | grep -ix "${{ secrets.ALIAS }}" | head -n 1 || true)
+          # Auto-detect exact alias from keystore (handles case sensitivity & multi-key keystores)
+          ALIASES=$(keytool -list -keystore release-key.jks -storepass "${{ secrets.KEY_STORE_PASSWORD }}" | grep "PrivateKeyEntry" | cut -d',' -f1 || true)
+          KEY_ALIAS=$(echo "$ALIASES" | grep -i "^${{ secrets.ALIAS }}$" | head -n 1 || true)
           if [ -z "$KEY_ALIAS" ]; then
-            KEY_ALIAS=$(echo "$ALL_ALIASES" | head -n 1)
+            KEY_ALIAS=$(echo "$ALIASES" | head -n 1 || true)
           fi
-
           if [ -z "$KEY_ALIAS" ]; then
-            echo "Error: No PrivateKeyEntry found in release-key.jks!"
-            exit 1
+            KEY_ALIAS="${{ secrets.ALIAS }}"
           fi
-
-          echo "Signing APK with detected keystore alias: $KEY_ALIAS"
+          echo "Using signing alias: $KEY_ALIAS"
 
           "$BUILD_TOOLS/zipalign" -v -p 4 "$RAW_APK" aligned.apk
           "$BUILD_TOOLS/apksigner" sign \
@@ -100,10 +96,10 @@ jobs:
 
           "$BUILD_TOOLS/apksigner" verify --print-certs "${{ inputs.app_folder }}-release.apk"
 
-      - name: Publish Signed APK to Aura-App-Store
+      - name: Publish Signed APK to Aura-app-store
         uses: softprops/action-gh-release@v2
         with:
-          repository: Gopiji1122/Aura-App-Store
+          repository: Gopiji1122/Aura-app-store
           token: ${{ secrets.PUBLIC_REPO_TOKEN }}
           tag_name: ${{ inputs.app_folder }}-${{ inputs.version }}
           name: ${{ inputs.app_folder }} ${{ inputs.version }}

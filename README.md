@@ -12,3 +12,5 @@ Private multi-app source repository for **Aura App Store**.
 2. Open **Actions → Build, Sign & Release to Aura App Store → Run workflow**.
 3. Pick the app folder, enter version (e.g. `v1.0.0`), add release notes, and tap **Run workflow**.
 4. The signed APK is automatically published to `Aura-App-Store` and appears live on your store website!
+
+- **AuraMusicPlayer** (`com.aura.music`) — Offline Music Player
