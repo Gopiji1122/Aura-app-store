@@ -27,7 +27,7 @@ on:
 
 jobs:
   build-and-publish:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout Private Source
@@ -97,4 +97,3 @@ jobs:
       - name: Cleanup Keystore
         if: always()
         run: rm -f release-key.jks aligned.apk
-concurrency: 
