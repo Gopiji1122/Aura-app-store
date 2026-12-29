@@ -1155,7 +1155,7 @@
             <p>Clean AMOLED design, zero ads, and direct signed APK downloads — built for speed and everyday privacy.</p>
             <div class="hero-stats">
               <div class="hero-stat">Total Downloads: <strong id="hero-total-dl">0</strong></div>
-              <div class="hero-stat">Apps Available: <strong id="hero-app-count">2</strong></div>
+              <div class="hero-stat">Apps Available: <strong id="hero-app-count">3</strong></div>
               <div class="hero-stat">Status: <strong style="color:#86efac;">100% Ad-Free</strong></div>
             </div>
           </div>
@@ -1274,6 +1274,41 @@
           { src: "screenshots/auramusicplayer/home.jpg", caption: "AMOLED Home & Jump Back In" },
           { src: "screenshots/auramusicplayer/library.jpg", caption: "Albums & Music Library" },
           { src: "screenshots/auramusicplayer/recent.jpg", caption: "Recently Added & Playlists" }
+        ]
+      },
+      {
+        id: "auraidm",
+        prefix: "AuraIDM",
+        name: "Aura IDM",
+        category: "utilities",
+        categoryLabel: "Utilities & Tools",
+        developer: "Aura Apps • Gopiji1122",
+        tagline: "High-speed multi-TCP download manager (up to 16 connections) with resume & built-in browser.",
+        about: "Aura IDM is a lightweight, ultra-fast Android download manager engineered for maximum speed and reliability. Split files across up to 16 parallel TCP connections, inspect servers with instant HTTP 206 range & ETag checks before downloading, pause and resume seamlessly without losing progress, and grab links directly from the built-in browser — completely ad-free and privacy-first.",
+        gradient: "linear-gradient(135deg, #38bdf8, #0284c7)",
+        iconSvg: `<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>`,
+        features: [
+          { icon: "⚡", title: "Up to 16 TCP Connections", desc: "Choose Normal (4), Fast (8), Ultra Fast (16), or Custom parallel TCP modes for blazing speeds." },
+          { icon: "🔍", title: "HTTP 206 Server Check", desc: "Verify file size, MIME type, byte-range support, ETag, and resume capability before starting." },
+          { icon: "⏯️", title: "Pause, Resume & Recovery", desc: "Pause and resume large downloads anytime with automatic segmented progress tracking." },
+          { icon: "🌐", title: "Built-In Web Browser", desc: "Browse pages, switch desktop/mobile views, and capture download links right inside the app." },
+          { icon: "📂", title: "Custom Save Locations", desc: "Save to Downloads/AuraIDM by default or pick any custom folder via Storage Access Framework." },
+          { icon: "🪶", title: "Ultra-Light & Ad-Free", desc: "Under 2 MB signed APK with clean dark UI, zero ads, and zero background trackers." }
+        ],
+        specs: [
+          { k: "Package ID", v: "com.auraidm" },
+          { k: "Category", v: "Utilities & Tools" },
+          { k: "Min Android", v: "Android 8.0+ (API 26)" },
+          { k: "Target SDK", v: "Android 16 (API 36)" },
+          { k: "Download Engine", v: "OkHttp + 16x Multi-TCP" },
+          { k: "Resume Support", v: "HTTP 206 Byte-Range" },
+          { k: "Ads & Trackers", v: "Zero Ads • Zero Tracking" },
+          { k: "License", v: "100% Free Forever" }
+        ],
+        screenshots: [
+          { src: "screenshots/auraidm/active.jpg", caption: "Ultra-Fast 16-TCP Downloads" },
+          { src: "screenshots/auraidm/new_download.jpg", caption: "Smart Server Check & Modes" },
+          { src: "screenshots/auraidm/browser.jpg", caption: "Built-In Web Browser" }
         ]
       }
     ];
