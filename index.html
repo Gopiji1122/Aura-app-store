@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Aura App Store — Free, Offline & Ad-Free Android Apps</title>
+  <meta name="description" content="Download 100% free, ad-free, offline-first Android apps including Study Tracker. Direct verified APK downloads." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://gopiji1122.github.io/Aura-app-store/" />
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0e1015;
+      --surface-2: #161922;
+      --border: #232836;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #f97316;
+      --accent-2: #fb923c;
+      --green: #10b981;
+      --green-bg: rgba(16, 185, 129, 0.12);
+      --green-border: rgba(16, 185, 129, 0.35);
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    }
+    html, body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      min-height: 100vh;
+      padding: 18px 14px 64px;
+      background-image: radial-gradient(circle at 50% -10%, rgba(249, 115, 22, 0.14), transparent 55%);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 16px 0 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent-2);
+      background: rgba(249, 115, 22, 0.12);
+      border: 1px solid rgba(249, 115, 22, 0.3);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.25px;
+    }
+    header h1 {
+      font-size: clamp(1.7rem, 5vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.6px;
+      background: linear-gradient(135deg, #ffffff 30%, #cbd5e1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    header p {
+      color: var(--muted);
+      margin-top: 6px;
+      font-size: clamp(0.88rem, 2.5vw, 1rem);
+    }
+    .stats-bar {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      max-width: 100%;
+    }
+    .stats-bar strong { color: var(--text); font-weight: 700; }
+
+    /* Search */
+    .search-wrap {
+      width: 100%;
+      margin-bottom: 18px;
+    }
+    .search-input {
+      width: 100%;
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 13px 16px;
+      border-radius: 14px;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .search-input::placeholder { color: #64748b; }
+
+    /* Grid & Cards — strict min-width: 0 prevents mobile horizontal overflow */
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
+      width: 100%;
+    }
+    .card {
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      transition: border-color 0.2s;
+      scroll-margin-top: 20px;
+    }
+    .card:hover { border-color: #334155; }
+    .card.highlight { border-color: var(--accent); box-shadow: 0 0 0 1px rgba(249, 115, 22, 0.35); }
+
+    .top {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      min-width: 0;
+    }
+    .app-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+    .info { flex: 1; min-width: 0; }
+    .title-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .info h2 { font-size: 1.18rem; font-weight: 700; }
+    .badge {
+      font-size: 0.72rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--green-bg);
+      color: var(--green);
+      border: 1px solid var(--green-border);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .desc {
+      color: var(--muted);
+      font-size: 0.89rem;
+      margin-top: 6px;
+      word-wrap: break-word;
+    }
+
+    /* Screenshot Carousel (Mobile: smooth horizontal snap scroll; Desktop: balanced 3-col showcase) */
+    .sc-section {
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      margin-top: 16px;
+    }
+    .sc-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+      scrollbar-color: #2c3344 transparent;
+    }
+    .sc-item {
+      flex: 0 0 144px;
+      width: 144px;
+      scroll-snap-align: start;
+      cursor: pointer;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #060709;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .sc-item:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .sc-item img {
+      width: 100%;
+      aspect-ratio: 9 / 19.5;
+      object-fit: cover;
+      display: block;
+    }
+    .sc-cap {
+      font-size: 0.72rem;
+      color: var(--muted);
+      text-align: center;
+      padding: 6px 6px;
+      background: var(--surface-2);
+      border-top: 1px solid var(--border);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 14px;
+    }
+    .chip {
+      font-size: 0.77rem;
+      color: #cbd5e1;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+
+    /* Meta: 2x2 on mobile, 4-col on tablet/desktop */
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin: 16px 0;
+    }
+    .meta-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 10px;
+      text-align: center;
+    }
+    .meta-label { font-size: 0.72rem; color: var(--muted); display: block; }
+    .meta-val { font-size: 0.92rem; font-weight: 700; color: var(--text); }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: none;
+      transition: opacity 0.15s, transform 0.1s;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #ea580c);
+      color: #fff;
+      flex: 1 1 200px;
+    }
+    .btn-primary.disabled {
+      background: #1e2430;
+      color: #64748b;
+      pointer-events: none;
+    }
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      flex: 0 1 auto;
+    }
+
+    .notes {
+      margin-top: 14px;
+      font-size: 0.84rem;
+      color: #cbd5e1;
+      background: #090b0f;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      display: none;
+      white-space: pre-line;
+    }
+    .notes.open { display: block; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 12px;
+      padding: 20px;
+      z-index: 200;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 82vh;
+      border-radius: 18px;
+      border: 1px solid #334155;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+    }
+    .lightbox-cap { color: var(--muted); font-size: 0.9rem; }
+
+    .guide {
+      margin-top: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+    }
+    .guide h3 { font-size: 1rem; margin-bottom: 10px; color: var(--text); }
+    .guide ol { padding-left: 20px; color: var(--muted); font-size: 0.88rem; display: grid; gap: 6px; }
+    .guide strong { color: var(--text); }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      color: #64748b;
+      font-size: 0.82rem;
+    }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--text); }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #1e293b;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid #334155;
+      opacity: 0;
+      transition: all 0.25s ease;
+      z-index: 99;
+      white-space: nowrap;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+
+    /* Tablet & Desktop Responsive Enhancements */
+    @media (min-width: 640px) {
+      body { padding: 28px 24px 80px; }
+      .card { padding: 26px; border-radius: 24px; }
+      .app-icon { width: 72px; height: 72px; border-radius: 18px; font-size: 1.75rem; }
+      .info h2 { font-size: 1.38rem; }
+      .desc { font-size: 0.95rem; }
+      .meta { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+      .sc-strip {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+        overflow-x: visible;
+        padding-bottom: 0;
+      }
+      .sc-item {
+        width: 100%;
+        flex: none;
+        border-radius: 18px;
+      }
+      .sc-cap { font-size: 0.8rem; padding: 8px 10px; }
+      .guide { padding: 22px 26px; }
+    }
+
+    @media (min-width: 900px) {
+      .sc-strip {
+        max-width: 720px;
+        margin: 0 auto;
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand-pill">🛡️ Verified Signed APKs • 100% Free</div>
+      <h1>Aura App Store</h1>
+      <p>Ad-Free, Privacy-First & Offline Android Apps</p>
+      <div class="stats-bar">
+        <span>Total Downloads: <strong id="total-dl">Loading...</strong></span>
+        <span>Apps Available: <strong id="app-count">0</strong></span>
+      </div>
+    </header>
+
+    <div class="search-wrap">
+      <input id="search" class="search-input" type="search" placeholder="Search apps (e.g. Study Tracker, Music Player, PDF)..." />
+    </div>
+
+    <div id="apps-grid" class="grid"></div>
+
+    <section class="guide">
+      <h3>📲 How to Install APK on Android</h3>
+      <ol>
+        <li>Tap <strong>Download APK</strong> on any app card above.</li>
+        <li>Open the downloaded <code>.apk</code> file from your browser or File Manager.</li>
+        <li>If prompted, tap <strong>Settings → Allow from this source</strong> and tap <strong>Install</strong>.</li>
+        <li>All apps are permanently signed so future versions install cleanly without losing your data.</li>
+      </ol>
+    </section>
+
+    <footer>
+      Built with ❤️ by Gopal Gorchhiya • Hosted free on <a href="https://github.com/Gopiji1122/Aura-app-store" target="_blank" rel="noopener">GitHub Releases</a>
+    </footer>
+  </div>
+
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="App screenshot preview" />
+    <div id="lightbox-cap" class="lightbox-cap"></div>
+  </div>
+
+  <div id="toast" class="toast">Link copied!</div>
+
+  <script>
+    const REPO = "Gopiji1122/Aura-app-store";
+    const BLOCKED_NOTE_PHRASE = "banking & upi-safe release with performance improvements";
+
+    const APPS = [
+      {
+        id: "studytracker",
+        prefix: "StudyTracker",
+        name: "Study Tracker",
+        badge: "100% Offline & Ad-Free",
+        iconText: "ST",
+        gradient: "linear-gradient(135deg, #f97316, #ea580c)",
+        description: "Track daily screen time, set strict app limits, run Pomodoro & focus study sessions, and monitor weekly study trends — completely offline with zero ads.",
+        features: ["Strict Study Mode", "Pomodoro & Countdown", "Daily App Limits", "7-Day & 30-Day Reports", "Hindi & English"],
+        screenshots: [
+          { src: "screenshots/studytracker/home.jpg", caption: "Home Dashboard" },
+          { src: "screenshots/studytracker/study.jpg", caption: "Study Timer & Pomodoro" },
+          { src: "screenshots/studytracker/reports.jpg", caption: "Screen Time Reports" }
+        ]
+      },
+      {
+        id: "auramusicplayer",
+        prefix: "AuraMusicPlayer",
+        name: "Aura Music Player",
+        badge: "100% Offline & Ad-Free",
+        iconText: "♪",
+        gradient: "linear-gradient(135deg, #ec4899, #8b5cf6)",
+        description: "Play your local music library with a built-in Equalizer, synced LRC lyrics, AIFF & MIDI support, smart folder rules, playlists, and custom AMOLED themes — completely offline with zero ads.",
+        features: ["Equalizer & Bass Boost", "Synced Lyrics", "AIFF & MIDI Support", "Smart Folder Rules", "Playlists & Themes", "100% Offline"],
+        screenshots: []
+      }
+    ];
+
+    const grid = document.getElementById("apps-grid");
+    const totalDlEl = document.getElementById("total-dl");
+    const appCountEl = document.getElementById("app-count");
+    const searchInput = document.getElementById("search");
+    const toastEl = document.getElementById("toast");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxCap = document.getElementById("lightbox-cap");
+
+    let enrichedApps = [];
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      setTimeout(() => toastEl.classList.remove("show"), 2200);
+    }
+
+    window.openLightbox = (src, caption) => {
+      lightboxImg.src = src;
+      lightboxCap.textContent = caption || "";
+      lightbox.classList.add("open");
+    };
+
+    window.closeLightbox = () => {
+      lightbox.classList.remove("open");
+    };
+
+    function formatSize(bytes) {
+      if (!bytes) return "—";
+      return (bytes / (1024 * 1024)).toFixed(1) + " MB";
+    }
+
+    function formatDate(iso) {
+      if (!iso) return "—";
+      return new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+    }
+
+    function cleanReleaseNotes(rawBody, releaseCount) {
+      if (!rawBody) return "";
+      const trimmed = rawBody.trim();
+      if (!trimmed) return "";
+      if (trimmed.toLowerCase().includes(BLOCKED_NOTE_PHRASE)) return "";
+      if (releaseCount <= 1) return "";
+      return trimmed;
+    }
+
+    function renderApps(filter = "") {
+      const q = filter.trim().toLowerCase();
+      const list = enrichedApps.filter(a =>
+        !q ||
+        a.name.toLowerCase().includes(q) ||
+        a.description.toLowerCase().includes(q) ||
+        a.features.some(f => f.toLowerCase().includes(q))
+      );
+
+      grid.innerHTML = list.map(app => {
+        const hasApk = Boolean(app.downloadUrl);
+        const btnLabel = hasApk ? `⬇ Download APK (${app.version})` : "Coming Soon";
+        const dateLabel = app.releaseCount > 1 ? "Updated" : "Released";
+        const notesBtn = app.releaseNotes
+          ? `<button class="btn btn-secondary" onclick="toggleNotes('${app.id}')">📋 Release Notes</button>`
+          : "";
+
+        const scHtml = (app.screenshots && app.screenshots.length)
+          ? `<div class="sc-section"><div class="sc-strip">
+              ${app.screenshots.map(sc => `
+                <div class="sc-item" onclick="openLightbox('${sc.src}', '${sc.caption}')">
+                  <img src="${sc.src}" alt="${app.name} - ${sc.caption}" loading="lazy" />
+                  <div class="sc-cap">${sc.caption}</div>
+                </div>
+              `).join("")}
+            </div></div>`
+          : "";
+
+        return `
+          <article class="card" id="${app.id}">
+            <div class="top">
+              <div class="app-icon" style="background: ${app.gradient}">${app.iconText}</div>
+              <div class="info">
+                <div class="title-row">
+                  <h2>${app.name}</h2>
+                  <span class="badge">${app.badge}</span>
+                </div>
+                <p class="desc">${app.description}</p>
+              </div>
+            </div>
+
+            ${scHtml}
+
+            <div class="features">
+              ${app.features.map(f => `<span class="chip">${f}</span>`).join("")}
+            </div>
+
+            <div class="meta">
+              <div class="meta-box">
+                <span class="meta-label">Version</span>
+                <span class="meta-val">${app.version || "v1.0.0"}</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-label">Size</span>
+                <span class="meta-val">${formatSize(app.sizeBytes)}</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-label">Downloads</span>
+                <span class="meta-val">${app.downloads.toLocaleString("en-IN")}</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-label">${dateLabel}</span>
+                <span class="meta-val">${formatDate(app.updatedAt)}</span>
+              </div>
+            </div>
+
+            <div class="actions">
+              <a class="btn btn-primary ${hasApk ? "" : "disabled"}" href="${app.downloadUrl || "#"}">${btnLabel}</a>
+              ${notesBtn}
+              <button class="btn btn-secondary" onclick="shareApp('${app.id}', '${app.name}')">🔗 Share</button>
+            </div>
+
+            ${app.releaseNotes ? `<div id="notes-${app.id}" class="notes">${app.releaseNotes}</div>` : ""}
+          </article>
+        `;
+      }).join("");
+
+      const hashId = location.hash.replace("#", "");
+      if (hashId) {
+        const el = document.getElementById(hashId);
+        if (el) {
+          el.classList.add("highlight");
+          el.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      }
+    }
+
+    window.toggleNotes = (id) => {
+      const el = document.getElementById("notes-" + id);
+      if (el) el.classList.toggle("open");
+    };
+
+    window.shareApp = async (id, name) => {
+      const url = `${location.origin}${location.pathname}#${id}`;
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: `${name} — Aura App Store`, text: `Download ${name} free on Aura App Store`, url });
+          return;
+        } catch (_) {}
+      }
+      try {
+        await navigator.clipboard.writeText(url);
+        showToast("Direct app link copied!");
+      } catch (_) {
+        showToast(url);
+      }
+    };
+
+    async function loadReleases() {
+      appCountEl.textContent = APPS.length;
+      let releases = [];
+      try {
+        const res = await fetch(`https://api.github.com/repos/${REPO}/releases?per_page=100`);
+        if (res.ok) releases = await res.json();
+      } catch (_) {}
+
+      let grandTotal = 0;
+      const matchedReleaseIds = new Set();
+
+      enrichedApps = APPS.map(app => {
+        const appReleases = releases.filter(r =>
+          !r.draft && r.tag_name.toLowerCase().startsWith(app.prefix.toLowerCase() + "-")
+        );
+        let downloads = 0;
+        appReleases.forEach(r => {
+          matchedReleaseIds.add(r.id);
+          (r.assets || []).forEach(asset => {
+            if (asset.name.endsWith(".apk")) downloads += (asset.download_count || 0);
+          });
+        });
+        grandTotal += downloads;
+
+        const latest = appReleases[0];
+        const apkAsset = latest?.assets?.find(a => a.name.endsWith(".apk"));
+        const version = latest ? latest.tag_name.replace(new RegExp("^" + app.prefix + "-", "i"), "") : "";
+
+        return {
+          ...app,
+          version,
+          downloads,
+          releaseCount: appReleases.length,
+          sizeBytes: apkAsset?.size || 0,
+          downloadUrl: apkAsset?.browser_download_url || "",
+          updatedAt: latest?.published_at || "",
+          releaseNotes: cleanReleaseNotes(latest?.body, appReleases.length)
+        };
+      });
+
+      const extraMap = new Map();
+      releases.filter(r => !r.draft && !matchedReleaseIds.has(r.id)).forEach(r => {
+        const apkAsset = (r.assets || []).find(a => a.name.endsWith(".apk"));
+        if (!apkAsset) return;
+        const prefix = r.tag_name.split("-")[0] || r.name;
+        const dl = apkAsset.download_count || 0;
+        grandTotal += dl;
+        if (!extraMap.has(prefix)) {
+          extraMap.set(prefix, {
+            id: prefix.toLowerCase(),
+            prefix,
+            name: prefix,
+            badge: "Verified Signed APK",
+            iconText: prefix.slice(0, 2).toUpperCase(),
+            gradient: "linear-gradient(135deg, #3b82f6, #1d4ed8)",
+            description: "Free, signed offline Android app from Aura App Store.",
+            features: ["Signed Release", "Ad-Free", "Direct APK"],
+            screenshots: [],
+            version: r.tag_name.replace(new RegExp("^" + prefix + "-", "i"), ""),
+            downloads: dl,
+            releaseCount: 1,
+            sizeBytes: apkAsset.size || 0,
+            downloadUrl: apkAsset.browser_download_url,
+            updatedAt: r.published_at,
+            releaseNotes: ""
+          });
+        } else {
+          const item = extraMap.get(prefix);
+          item.downloads += dl;
+          item.releaseCount += 1;
+        }
+      });
+
+      extraMap.forEach(v => enrichedApps.push(v));
+      appCountEl.textContent = enrichedApps.length;
+      totalDlEl.textContent = grandTotal.toLocaleString("en-IN");
+      renderApps(searchInput.value);
+    }
+
+    searchInput.addEventListener("input", (e) => renderApps(e.target.value));
+    loadReleases();
+  </script>
+</body>
+</html>

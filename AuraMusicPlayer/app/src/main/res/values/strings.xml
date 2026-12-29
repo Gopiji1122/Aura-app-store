@@ -1,5 +1,0 @@
-<resources>
-    <string name="app_name">Aura Music Player</string>
-    <string name="playback_channel_name">Aura Playback</string>
-    <string name="playback_channel_description">Controls for currently playing local audio</string>
-</resources>
