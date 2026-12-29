@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Study Tracker</string>
+    <string name="banking_safe_badge_desc">100% बैंकिंग और UPI सुरक्षित: बिना Accessibility परमिशन के काम करता है, इसलिए BHIM UPI, YONO SBI और सभी बैंकिंग ऐप्स बिना किसी चेतावनी के चलते हैं।</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_apps">ऐप्स</string>
+    <string name="nav_study">अध्ययन</string>
+    <string name="nav_reports">रिपोर्ट</string>
+    <string name="cd_settings">सेटिंग्स</string>
+    <string name="cd_back">वापस</string>
+    <string name="cd_refresh">रिफ्रेश करें</string>
+    <string name="cd_search">ऐप खोजें</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">सुप्रभात</string>
+    <string name="greeting_afternoon">नमस्कार</string>
+    <string name="greeting_evening">शुभ संध्या</string>
+    <string name="greeting_subtitle">ध्यान केंद्रित रखें। आज का दिन सार्थक बनाएं।</string>
+
+    <!-- Status Badges -->
+    <string name="status_on_track">नियंत्रण में</string>
+    <string name="status_warning">चेतावनी</string>
+    <string name="status_limit_reached">सीमा पूर्ण</string>
+    <string name="status_active">सक्रिय</string>
+    <string name="status_idle">तैयार</string>
+    <string name="status_granted">अनुमत</string>
+    <string name="status_missing">आवश्यक</string>
+    <string name="status_enabled">चालू</string>
+    <string name="status_disabled">बंद</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_today_screen_time">आज का स्क्रीन टाइम</string>
+    <string name="home_daily_limit_format">दैनिक सीमा: %s</string>
+    <string name="home_left_format">%s शेष</string>
+    <string name="home_over_format">%s अधिक</string>
+    <string name="home_vs_yesterday_less">कल से %s कम</string>
+    <string name="home_vs_yesterday_more">कल से %s अधिक</string>
+    <string name="home_vs_yesterday_same">कल के बराबर</string>
+    <string name="home_study_time">अध्ययन समय</string>
+    <string name="home_study_goal_format">लक्ष्य: %s</string>
+    <string name="home_focus_streak">फोकस स्ट्रीक</string>
+    <string name="home_days_format">%d दिन</string>
+    <string name="home_day_singular">1 दिन</string>
+    <string name="home_top_apps">आज के मुख्य ऐप्स</string>
+    <string name="see_all">सभी देखें</string>
+    <string name="home_focus_mode_title">फोकस मोड</string>
+    <string name="home_focus_mode_ready">पढ़ाई के लिए तैयार हैं?</string>
+    <string name="home_focus_mode_active_format">सक्रिय • %s शेष</string>
+    <string name="home_daily_summary">दैनिक सारांश</string>
+    <string name="home_sessions_done">पूर्ण सत्र</string>
+    <string name="home_blocked_attempts">रोके गए प्रयास</string>
+    <string name="home_unlocks">अनलॉक</string>
+    <string name="home_focus_score">फोकस स्कोर</string>
+    <string name="home_no_usage_title">उपयोग डेटा उपलब्ध नहीं है</string>
+    <string name="home_no_usage_desc">सही स्क्रीन टाइम और शीर्ष ऐप देखने के लिए Usage Access अनुमति दें।</string>
+    <string name="home_grant_access">अनुमति दें</string>
+    <string name="home_empty_apps">आज अभी तक किसी ऐप का उपयोग रिकॉर्ड नहीं हुआ है।</string>
+
+    <!-- App Control -->
+    <string name="apps_title">ऐप नियंत्रण</string>
+    <string name="apps_search_hint">इंस्टॉल ऐप्स खोजें…</string>
+    <string name="apps_add_limit">ऐप लिमिट जोड़ें</string>
+    <string name="apps_add_limit_desc">किसी भी ऐप के लिए समय सीमा सेट करें</string>
+    <string name="apps_today_usage_format">आज %s</string>
+    <string name="apps_limit_badge_format">%d मि/दिन</string>
+    <string name="apps_no_limit">कोई सीमा नहीं</string>
+    <string name="apps_remaining_format">%s शेष</string>
+    <string name="apps_blocked_badge">प्रतिबंधित</string>
+    <string name="apps_warning_badge">केवल चेतावनी</string>
+    <string name="apps_empty_filter">इस फ़िल्टर से कोई ऐप नहीं मिला।</string>
+    <string name="apps_overlay_banner">कठोर ऐप प्रतिबंध लागू करने के लिए Display Over Other Apps चालू करें (बैंकिंग व UPI सुरक्षित)।</string>
+    <string name="apps_usage_banner">आज का उपयोग देखने और सीमा लागू करने के लिए Usage Access दें।</string>
+
+    <!-- Categories -->
+    <string name="cat_all">सभी ऐप्स</string>
+    <string name="cat_social">सोशल मीडिया</string>
+    <string name="cat_entertainment">मनोरंजन</string>
+    <string name="cat_games">गेम्स</string>
+    <string name="cat_education">शिक्षा</string>
+    <string name="cat_productivity">उत्पादकता</string>
+    <string name="cat_other">अन्य</string>
+
+    <!-- App Rule Dialog -->
+    <string name="rule_title">ऐप नियम</string>
+    <string name="rule_daily_limit">दैनिक सीमा</string>
+    <string name="rule_minutes_format">%d मिनट / दिन</string>
+    <string name="rule_mode">प्रतिबंध मोड</string>
+    <string name="rule_mode_warning">केवल चेतावनी</string>
+    <string name="rule_mode_warning_desc">ऐप को ब्लॉक किए बिना केवल अलर्ट भेजें।</string>
+    <string name="rule_mode_strict">कठोर प्रतिबंध</string>
+    <string name="rule_mode_strict_desc">सीमा पूरी होने पर अगले दिन तक प्रतिबंध स्क्रीन दिखाएं।</string>
+    <string name="rule_warn_80">80% उपयोग पर चेतावनी</string>
+    <string name="rule_warn_90">90% उपयोग पर चेतावनी</string>
+    <string name="rule_category">श्रेणी</string>
+    <string name="rule_save">नियम सहेजें</string>
+    <string name="rule_remove">सीमा हटाएं</string>
+    <string name="rule_cancel">रद्द करें</string>
+
+    <!-- Strict Study Mode -->
+    <string name="focus_setup_title">स्ट्रिक्ट स्टडी मोड</string>
+    <string name="focus_setup_subtitle">ध्यान भटकाने वाले ऐप्स रोकें। बेहतर पढ़ें।</string>
+    <string name="focus_min_unit">मिनट</string>
+    <string name="focus_select_allowed">अनुमत ऐप्स चुनें (अधिकतम 4)</string>
+    <string name="focus_selected_count_format">%d चयनित</string>
+    <string name="focus_max_four_note">अधिकतम 4 अतिरिक्त ऐप्स चुनें। फ़ोन, आपातकालीन कॉल, SMS और सेटिंग्स सुरक्षित रूप से उपलब्ध रहेंगे।</string>
+    <string name="focus_warning_banner">इस सत्र के दौरान अन्य गैर-ज़रूरी ऐप्स सर्वश्रेष्ठ प्रयास के आधार पर ब्लॉक रहेंगे।</string>
+    <string name="focus_start_button">फोकस सत्र शुरू करें</string>
+    <string name="focus_pick_apps">ऐप्स चुनें</string>
+    <string name="focus_no_apps_selected">अधिकतम 4 अध्ययन ऐप चुनने के लिए + पर टैप करें</string>
+    <string name="focus_session_active">फोकस सत्र सक्रिय है</string>
+    <string name="focus_allowed_apps">अनुमत ऐप्स</string>
+    <string name="focus_started_at_format">प्रारंभ: %s</string>
+    <string name="focus_ends_at_format">समाप्ति: %s</string>
+    <string name="focus_motivation">“आप बहुत अच्छा कर रहे हैं! जारी रखें…”</string>
+    <string name="focus_end_session">सत्र समाप्त करें</string>
+    <string name="focus_end_confirm_title">सत्र पहले समाप्त करें?</string>
+    <string name="focus_end_confirm_body">पहले समाप्त करने पर ब्लॉकिंग तुरंत बंद हो जाएगी और अब तक का समय सेव होगा।</string>
+    <string name="focus_end_confirm_action">समाप्त करें</string>
+    <string name="focus_keep_going">जारी रखें</string>
+    <string name="focus_need_overlay">Display Over Other Apps बंद है। स्ट्रिक्ट स्टडी मोड में ऐप्स ब्लॉक करने के लिए इसे चालू करें — 100% बैंकिंग व UPI सुरक्षित (Accessibility की ज़रूरत नहीं)।</string>
+    <string name="focus_allow_early_cancel">बीच में रद्द करने की अनुमति दें</string>
+    <string name="focus_allow_early_cancel_on">चालू होने पर सत्र के दौरान ‘सत्र समाप्त करें’ बटन उपलब्ध रहेगा।</string>
+    <string name="focus_allow_early_cancel_off">लॉक्ड मोड: टाइमर पूरा होने तक ऐप के अंदर रोकने का कोई विकल्प नहीं होगा।</string>
+    <string name="focus_locked_title">%s तक सख्ती से लॉक</string>
+    <string name="focus_locked_desc">इस सत्र के लिए बीच में रद्द करना बंद है। टाइमर पूरा होते ही ऐप्स अपने-आप अनलॉक हो जाएंगे।</string>
+    <string name="settings_clear_blocked_by_focus">लॉक्ड फोकस मोड सत्र के दौरान डेटा साफ़ नहीं किया जा सकता।</string>
+
+    <!-- Restriction Screen -->
+    <string name="block_title_study">स्टडी मोड सक्रिय है</string>
+    <string name="block_subtitle_study">आपके फोकस सत्र के दौरान यह ऐप ब्लॉक है।</string>
+    <string name="block_title_limit">दैनिक सीमा पूर्ण हुई</string>
+    <string name="block_subtitle_limit_format">%s ने आपकी दैनिक सीमा पूरी कर ली है।</string>
+    <string name="block_title_global">दैनिक स्क्रीन-टाइम सीमा पूर्ण</string>
+    <string name="block_subtitle_global">थोड़ा विराम लें। रीसेट तक गैर-ज़रूरी ऐप्स रुके रहेंगे।</string>
+    <string name="block_remaining_time">शेष समय</string>
+    <string name="block_back_home">होम पर लौटें</string>
+    <string name="block_open_tracker">स्टडी ट्रैकर खोलें</string>
+    <string name="block_emergency">आपातकाल / कॉल</string>
+    <string name="block_footer">आज ध्यान दें, कल बेहतर बनाएं</string>
+
+    <!-- Study Productivity -->
+    <string name="study_title">अध्ययन</string>
+    <string name="study_tab_timer">टाइमर</string>
+    <string name="study_tab_subjects">विषय</string>
+    <string name="study_tab_goals">लक्ष्य</string>
+    <string name="study_mode_stopwatch">स्टॉपवॉच</string>
+    <string name="study_mode_countdown">काउंटडाउन</string>
+    <string name="study_mode_pomodoro">पोमोडोरो</string>
+    <string name="study_tap_start">शुरू करने के लिए टैप करें</string>
+    <string name="study_running">चालू है</string>
+    <string name="study_paused">रुका हुआ</string>
+    <string name="study_break_phase">विराम समय</string>
+    <string name="study_focus_phase">अध्ययन चरण</string>
+    <string name="study_start">शुरू करें</string>
+    <string name="study_pause">रोकें</string>
+    <string name="study_resume">फिर शुरू करें</string>
+    <string name="study_stop_save">बंद करें और सहेजें</string>
+    <string name="study_reset">रीसेट</string>
+    <string name="study_today_study">आज का अध्ययन</string>
+    <string name="study_subject_progress">विषय-वार प्रगति</string>
+    <string name="study_select_subject">विषय</string>
+    <string name="study_no_subject">सामान्य अध्ययन</string>
+    <string name="study_add_subject">विषय जोड़ें</string>
+    <string name="study_edit_subject">विषय संपादित करें</string>
+    <string name="study_delete_subject">हटाएं</string>
+    <string name="study_subject_name">विषय का नाम</string>
+    <string name="study_subject_goal_daily">दैनिक लक्ष्य (मिनट)</string>
+    <string name="study_subjects_empty">अभी कोई विषय नहीं है। गणित, इतिहास या विज्ञान जैसे विषय जोड़ें।</string>
+    <string name="study_goals_daily">दैनिक अध्ययन लक्ष्य</string>
+    <string name="study_goals_weekly">साप्ताहिक अध्ययन लक्ष्य</string>
+    <string name="study_goals_completed">आज के पूर्ण सत्र</string>
+    <string name="study_goals_streak">वर्तमान अध्ययन स्ट्रीक</string>
+    <string name="study_goals_break_reminder">विराम अनुस्मारक</string>
+    <string name="study_goals_break_desc">फोकस ब्लॉक पूरा होने पर आराम करने की सूचना दें।</string>
+    <string name="study_countdown_minutes">काउंटडाउन मिनट</string>
+    <string name="study_pomo_25_5">25 / 5</string>
+    <string name="study_pomo_50_10">50 / 10</string>
+    <string name="study_pomo_custom">कस्टम</string>
+    <string name="study_pomo_work_min">अध्ययन (मि)</string>
+    <string name="study_pomo_break_min">विराम (मि)</string>
+    <string name="study_recent_sessions">हाल के सत्र</string>
+    <string name="study_no_sessions">अभी कोई सहेजा गया सत्र नहीं है।</string>
+    <string name="study_save">सहेजें</string>
+    <string name="study_saved_toast">अध्ययन सत्र सहेजा गया</string>
+
+    <!-- Reports -->
+    <string name="reports_title">रिपोर्ट</string>
+    <string name="reports_tab_screen">स्क्रीन टाइम</string>
+    <string name="reports_tab_study">अध्ययन</string>
+    <string name="reports_tab_insights">विश्लेषण</string>
+    <string name="range_today">आज</string>
+    <string name="range_7d">7 दिन</string>
+    <string name="range_30d">30 दिन</string>
+    <string name="range_custom">कस्टम</string>
+    <string name="reports_weekly_screen_time">स्क्रीन टाइम ट्रेंड</string>
+    <string name="reports_daily_average">दैनिक औसत</string>
+    <string name="reports_total">कुल</string>
+    <string name="reports_study_vs_screen">अध्ययन बनाम स्क्रीन</string>
+    <string name="reports_most_used_apps">सर्वाधिक प्रयुक्त ऐप्स</string>
+    <string name="reports_study_trend">अध्ययन प्रगति</string>
+    <string name="reports_subject_breakdown">विषय-वार अध्ययन समय</string>
+    <string name="reports_unlocks">फ़ोन अनलॉक</string>
+    <string name="reports_launches_format">%d बार खुला</string>
+    <string name="reports_consistency">दैनिक निरंतरता</string>
+    <string name="reports_improvement">पिछली अवधि से तुलना</string>
+    <string name="reports_focus_score_title">पारदर्शी फोकस स्कोर</string>
+    <string name="reports_score_goal">अध्ययन लक्ष्य (45 अंक)</string>
+    <string name="reports_score_screen">स्क्रीन अनुशासन (35 अंक)</string>
+    <string name="reports_score_consistency">7-दिन की निरंतरता (20 अंक)</string>
+    <string name="reports_score_formula">स्कोर = अध्ययन लक्ष्य % × 45 + स्क्रीन अनुशासन × 35 + 7-दिन की निरंतरता × 20। कोई छिपा नियम नहीं।</string>
+    <string name="reports_no_data">इस अवधि के लिए कोई डेटा उपलब्ध नहीं है।</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_appearance">दिखावट</string>
+    <string name="theme_amoled">डार्क (AMOLED)</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="settings_language">भाषा</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी</string>
+    <string name="settings_screen_time">स्क्रीन-टाइम सेटिंग्स</string>
+    <string name="settings_study">अध्ययन सेटिंग्स</string>
+    <string name="settings_app_control">ऐप नियंत्रण सेटिंग्स</string>
+    <string name="settings_notifications">सूचनाएं</string>
+    <string name="settings_data">डेटा प्रबंधन</string>
+    <string name="settings_about">स्टडी ट्रैकर के बारे में</string>
+    <string name="settings_daily_limit">दैनिक स्क्रीन-टाइम सीमा</string>
+    <string name="settings_warn_80">80% चेतावनी अलर्ट</string>
+    <string name="settings_warn_90">90% चेतावनी अलर्ट</string>
+    <string name="settings_warn_100">100% सीमा अलर्ट</string>
+    <string name="settings_restrict_global">दैनिक सीमा पर गैर-ज़रूरी ऐप्स रोकें</string>
+    <string name="settings_reset_hour">दैनिक रीसेट समय</string>
+    <string name="settings_default_study_min">डिफ़ॉल्ट अध्ययन अवधि</string>
+    <string name="settings_daily_study_goal">दैनिक अध्ययन लक्ष्य</string>
+    <string name="settings_weekly_study_goal">साप्ताहिक अध्ययन लक्ष्य</string>
+    <string name="settings_pomo_defaults">पोमोडोरो अंतराल</string>
+    <string name="settings_usage_access">Usage Access</string>
+    <string name="settings_overlay_perm">Display Over Other Apps</string>
+    <string name="settings_notification_perm">सूचना अनुमति</string>
+    <string name="settings_battery_opt">बैटरी अनुकूलन</string>
+    <string name="settings_battery_tip">OnePlus / OxygenOS सुझाव: बैटरी उपयोग को Unrestricted रखें ताकि स्टडी फोकस सुरक्षा बैकग्राउंड में लगातार चलती रहे।</string>
+    <string name="settings_open_app_info">App Info खोलें</string>
+    <string name="settings_export_json">JSON बैकअप निर्यात करें</string>
+    <string name="settings_import_json">JSON बैकअप आयात करें</string>
+    <string name="settings_export_csv">रिपोर्ट CSV निर्यात करें</string>
+    <string name="settings_import_success_format">%d रिकॉर्ड सुरक्षित रूप से आयात हुए।</string>
+    <string name="settings_import_invalid">अमान्य बैकअप फ़ाइल। कोई डेटा नहीं बदला गया।</string>
+    <string name="settings_export_success">निर्यात सफलतापूर्वक सहेजा गया।</string>
+    <string name="settings_export_failed">निर्यात विफल रहा। पुनः प्रयास करें।</string>
+    <string name="settings_privacy_note" formatted="false">आपका सारा डेटा 100% ऑफ़लाइन आपके फ़ोन पर रहता है। कोई खाता, कोई सर्वर, कोई विज्ञापन नहीं।</string>
+    <string name="settings_limitations_note">तकनीकी नोट: बैंकिंग-सुरक्षित ब्लॉकिंग Usage Access और Display Over Other Apps (बिना Accessibility) पर काम करती है। बिना रूट या Device Owner के Settings या Force Stop से इसे रोका जा सकता है।</string>
+    <string name="settings_version_format">संस्करण %s</string>
+    <string name="settings_reset_data">सभी डेटा साफ़ करें</string>
+    <string name="settings_reset_data_confirm">यह आपके फ़ोन से सभी अध्ययन सत्र, विषय, ऐप सीमाएं और सहेजा गया उपयोग इतिहास स्थायी रूप से हटा देगा। इसे वापस नहीं किया जा सकता।</string>
+    <string name="settings_custom">कस्टम</string>
+    <string name="settings_hours_format">%d घंटे</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_welcome_title">अपने अध्ययन समय पर नियंत्रण रखें</string>
+    <string name="onboard_welcome_desc" formatted="false">असली स्क्रीन टाइम ट्रैक करें, ऐप सीमाएं सेट करें, और फोकस सत्र चलाएं — पूरी तरह ऑफ़लाइन।</string>
+    <string name="onboard_perm_usage_title">Usage Access</string>
+    <string name="onboard_perm_usage_desc">डैशबोर्ड, ऐप लिमिट और रिपोर्ट के लिए ऐप उपयोग समय पढ़ता है।</string>
+    <string name="onboard_perm_overlay_title">Display Over Other Apps</string>
+    <string name="onboard_perm_overlay_desc">ब्लॉक किया गया ऐप खुलते ही तुरंत फोकस लॉक स्क्रीन दिखाने के लिए। कोई Accessibility परमिशन नहीं — BHIM UPI और बैंकिंग ऐप्स के लिए 100% सुरक्षित।</string>
+    <string name="onboard_perm_notif_title">सूचनाएं</string>
+    <string name="onboard_perm_notif_desc" formatted="false">80%/90%/100% अलर्ट, विराम अनुस्मारक और सत्र पूर्ण सूचनाएं भेजता है।</string>
+    <string name="onboard_get_started">शुरू करें</string>
+    <string name="onboard_continue">आगे बढ़ें</string>
+    <string name="onboard_skip">अभी छोड़ें</string>
+
+    <!-- Audit additions -->
+    <string name="study_subject_stats_format">आज: %1$s • लक्ष्य: %2$s • कुल: %3$s</string>
+    <string name="study_subject_duplicate_error">इस नाम का विषय पहले से मौजूद है।</string>
+    <string name="reports_goal_completion">लक्ष्य पूर्णता</string>
+
+    <!-- Notification Channels & Messages -->
+    <string name="ch_usage_alerts">उपयोग अलर्ट</string>
+    <string name="ch_study_timers">अध्ययन टाइमर</string>
+    <string name="ch_focus_mode">फोकस मोड</string>
+    <string name="notif_global_warn_title">स्क्रीन-टाइम चेतावनी (%d%%)</string>
+    <string name="notif_global_warn_body">आपने %2$s की दैनिक सीमा में से %1$s उपयोग कर लिया है।</string>
+    <string name="notif_global_done_title">दैनिक स्क्रीन-टाइम सीमा पूर्ण</string>
+    <string name="notif_global_done_body">आपकी %s की दैनिक स्क्रीन-टाइम सीमा पूरी हो गई है।</string>
+    <string name="notif_app_warn_title">%1$s सीमा चेतावनी (%2$d%%)</string>
+    <string name="notif_app_warn_body">आज %1$s का उपयोग: %3$s में से %2$s।</string>
+    <string name="notif_app_done_title">%s दैनिक सीमा पूर्ण</string>
+    <string name="notif_app_done_body">%s की दैनिक सीमा पूरी हो गई है।</string>
+    <string name="notif_study_done_title">अध्ययन सत्र पूर्ण</string>
+    <string name="notif_study_done_body">शानदार! आपने %s अध्ययन किया।</string>
+    <string name="notif_break_title">विराम का समय</string>
+    <string name="notif_break_body">फोकस ब्लॉक पूरा हुआ। %d मिनट का आराम लें।</string>
+    <string name="notif_goal_done_title">दैनिक अध्ययन लक्ष्य पूर्ण!</string>
+    <string name="notif_goal_done_body">आपने आज %s का अध्ययन लक्ष्य पूरा किया।</string>
+    <string name="notif_focus_active_title">स्ट्रिक्ट स्टडी मोड सक्रिय</string>
+    <string name="notif_focus_active_body">समाप्ति समय: %s। ध्यान लगाए रखें!</string>
+    <string name="notif_limit_guard_title">ऐप लिमिट सुरक्षा सक्रिय</string>
+    <string name="notif_limit_guard_body">बैंकिंग-सुरक्षित फोकस गार्ड आपकी दैनिक ऐप सीमाओं की निगरानी कर रहा है।</string>
+    <string name="notif_focus_done_title">फोकस सत्र पूर्ण</string>
+    <string name="notif_focus_done_body">बहुत बढ़िया! अब सभी ऐप्स अनलॉक हैं।</string>
+
+    <!-- Misc -->
+    <string name="apply">लागू करें</string>
+    <string name="done">पूर्ण</string>
+    <string name="close">बंद करें</string>
+    <string name="confirm">पुष्टि करें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="delete">हटाएं</string>
+    <string name="edit">संपादित करें</string>
+    <string name="minutes_short">%dमि</string>
+    <string name="hours_minutes_short">%1$dघं %2$dमि</string>
+</resources>

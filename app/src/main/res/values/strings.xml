@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Study Tracker</string>
+    <string name="banking_safe_badge_desc">100% Banking &amp; UPI Safe: Works without Accessibility permission, so BHIM UPI, YONO SBI, and banking apps run smoothly with zero warnings.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_study">Study</string>
+    <string name="nav_reports">Reports</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_search">Search apps</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Good Morning</string>
+    <string name="greeting_afternoon">Good Afternoon</string>
+    <string name="greeting_evening">Good Evening</string>
+    <string name="greeting_subtitle">Stay focused. Make today count.</string>
+
+    <!-- Status Badges -->
+    <string name="status_on_track">On Track</string>
+    <string name="status_warning">Warning</string>
+    <string name="status_limit_reached">Limit Reached</string>
+    <string name="status_active">Active</string>
+    <string name="status_idle">Ready</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_missing">Needed</string>
+    <string name="status_enabled">Enabled</string>
+    <string name="status_disabled">Disabled</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_today_screen_time">Today\'s Screen Time</string>
+    <string name="home_daily_limit_format">Daily Limit: %s</string>
+    <string name="home_left_format">%s Left</string>
+    <string name="home_over_format">%s Over</string>
+    <string name="home_vs_yesterday_less">%s less than yesterday</string>
+    <string name="home_vs_yesterday_more">%s more than yesterday</string>
+    <string name="home_vs_yesterday_same">Same as yesterday</string>
+    <string name="home_study_time">Study Time</string>
+    <string name="home_study_goal_format">Goal: %s</string>
+    <string name="home_focus_streak">Focus Streak</string>
+    <string name="home_days_format">%d Days</string>
+    <string name="home_day_singular">1 Day</string>
+    <string name="home_top_apps">Top Apps Today</string>
+    <string name="see_all">See All</string>
+    <string name="home_focus_mode_title">Focus Mode</string>
+    <string name="home_focus_mode_ready">Ready to study?</string>
+    <string name="home_focus_mode_active_format">Active • %s left</string>
+    <string name="home_daily_summary">Daily Summary</string>
+    <string name="home_sessions_done">Sessions Done</string>
+    <string name="home_blocked_attempts">Blocked Attempts</string>
+    <string name="home_unlocks">Unlocks</string>
+    <string name="home_focus_score">Focus Score</string>
+    <string name="home_no_usage_title">No Usage Data Yet</string>
+    <string name="home_no_usage_desc">Grant Usage Access to display accurate screen-time totals and top apps.</string>
+    <string name="home_grant_access">Grant Access</string>
+    <string name="home_empty_apps">No app usage recorded yet today.</string>
+
+    <!-- App Control -->
+    <string name="apps_title">App Control</string>
+    <string name="apps_search_hint">Search installed apps…</string>
+    <string name="apps_add_limit">Add App Limit</string>
+    <string name="apps_add_limit_desc">Set limits for any app</string>
+    <string name="apps_today_usage_format">%s today</string>
+    <string name="apps_limit_badge_format">%d min/day</string>
+    <string name="apps_no_limit">No limit</string>
+    <string name="apps_remaining_format">%s left</string>
+    <string name="apps_blocked_badge">Restricted</string>
+    <string name="apps_warning_badge">Warn only</string>
+    <string name="apps_empty_filter">No apps match this filter.</string>
+    <string name="apps_overlay_banner">Allow Display Over Other Apps to enforce strict app restrictions (Banking &amp; UPI safe).</string>
+    <string name="apps_usage_banner">Grant Usage Access to see today\'s app usage and enforce limits.</string>
+
+    <!-- Categories -->
+    <string name="cat_all">All Apps</string>
+    <string name="cat_social">Social Media</string>
+    <string name="cat_entertainment">Entertainment</string>
+    <string name="cat_games">Games</string>
+    <string name="cat_education">Education</string>
+    <string name="cat_productivity">Productivity</string>
+    <string name="cat_other">Other</string>
+
+    <!-- App Rule Dialog -->
+    <string name="rule_title">App Rule</string>
+    <string name="rule_daily_limit">Daily Limit</string>
+    <string name="rule_minutes_format">%d min / day</string>
+    <string name="rule_mode">Restriction Mode</string>
+    <string name="rule_mode_warning">Warning Only</string>
+    <string name="rule_mode_warning_desc">Send alerts without blocking the app.</string>
+    <string name="rule_mode_strict">Strict Restriction</string>
+    <string name="rule_mode_strict_desc">Redirect to restriction screen once limit is reached until next day reset.</string>
+    <string name="rule_warn_80">Alert at 80% usage</string>
+    <string name="rule_warn_90">Alert at 90% usage</string>
+    <string name="rule_category">Category</string>
+    <string name="rule_save">Save Rule</string>
+    <string name="rule_remove">Remove Limit</string>
+    <string name="rule_cancel">Cancel</string>
+
+    <!-- Strict Study Mode -->
+    <string name="focus_setup_title">Strict Study Mode</string>
+    <string name="focus_setup_subtitle">Block Distractions. Focus Better.</string>
+    <string name="focus_min_unit">min</string>
+    <string name="focus_select_allowed">Select Allowed Apps (Max 4)</string>
+    <string name="focus_selected_count_format">%d selected</string>
+    <string name="focus_max_four_note">You can choose up to 4 additional apps. Phone, emergency calling, SMS, and Settings remain accessible safely.</string>
+    <string name="focus_warning_banner">All other non-essential apps will be blocked on a best-effort basis during this session.</string>
+    <string name="focus_start_button">Start Focus Session</string>
+    <string name="focus_pick_apps">Choose Apps</string>
+    <string name="focus_no_apps_selected">Tap + to pick up to 4 study apps</string>
+    <string name="focus_session_active">Focus Session Active</string>
+    <string name="focus_allowed_apps">Allowed Apps</string>
+    <string name="focus_started_at_format">Started: %s</string>
+    <string name="focus_ends_at_format">Ends: %s</string>
+    <string name="focus_motivation">“You are doing great! Keep going…”</string>
+    <string name="focus_end_session">End Session</string>
+    <string name="focus_end_confirm_title">End Focus Session Early?</string>
+    <string name="focus_end_confirm_body">Ending early stops blocking immediately and records your partial study duration.</string>
+    <string name="focus_end_confirm_action">End Early</string>
+    <string name="focus_keep_going">Keep Focusing</string>
+    <string name="focus_need_overlay">Display Over Other Apps is off. Enable it to block distracting apps during Strict Study Mode — 100% Banking &amp; UPI safe (no Accessibility needed).</string>
+    <string name="focus_allow_early_cancel">Allow Early Cancellation</string>
+    <string name="focus_allow_early_cancel_on">End Session button will stay available during this session.</string>
+    <string name="focus_allow_early_cancel_off">Locked mode: No option to stop inside the app until the timer completes.</string>
+    <string name="focus_locked_title">Strictly Locked Until %s</string>
+    <string name="focus_locked_desc">Early cancellation was disabled for this session. Apps unlock automatically when the timer finishes.</string>
+    <string name="settings_clear_blocked_by_focus">Cannot clear data while a locked Focus Mode session is active.</string>
+
+    <!-- Restriction Screen -->
+    <string name="block_title_study">Study Mode Active</string>
+    <string name="block_subtitle_study">This app is blocked during your focus session.</string>
+    <string name="block_title_limit">Daily Limit Reached</string>
+    <string name="block_subtitle_limit_format">%s has reached your daily limit.</string>
+    <string name="block_title_global">Daily Screen-Time Limit Reached</string>
+    <string name="block_subtitle_global">Take a break. Non-essential apps are paused until reset.</string>
+    <string name="block_remaining_time">Remaining Time</string>
+    <string name="block_back_home">Back to Home</string>
+    <string name="block_open_tracker">Open Study Tracker</string>
+    <string name="block_emergency">Emergency / Call</string>
+    <string name="block_footer">Focus Today, Achieve More</string>
+
+    <!-- Study Productivity -->
+    <string name="study_title">Study</string>
+    <string name="study_tab_timer">Timer</string>
+    <string name="study_tab_subjects">Subjects</string>
+    <string name="study_tab_goals">Goals</string>
+    <string name="study_mode_stopwatch">Stopwatch</string>
+    <string name="study_mode_countdown">Countdown</string>
+    <string name="study_mode_pomodoro">Pomodoro</string>
+    <string name="study_tap_start">Tap to start</string>
+    <string name="study_running">In progress</string>
+    <string name="study_paused">Paused</string>
+    <string name="study_break_phase">Break time</string>
+    <string name="study_focus_phase">Study phase</string>
+    <string name="study_start">Start</string>
+    <string name="study_pause">Pause</string>
+    <string name="study_resume">Resume</string>
+    <string name="study_stop_save">Stop &amp; Save</string>
+    <string name="study_reset">Reset</string>
+    <string name="study_today_study">Today\'s Study</string>
+    <string name="study_subject_progress">Subject-wise Progress</string>
+    <string name="study_select_subject">Subject</string>
+    <string name="study_no_subject">General Study</string>
+    <string name="study_add_subject">Add Subject</string>
+    <string name="study_edit_subject">Edit Subject</string>
+    <string name="study_delete_subject">Delete</string>
+    <string name="study_subject_name">Subject name</string>
+    <string name="study_subject_goal_daily">Daily goal (minutes)</string>
+    <string name="study_subjects_empty">No subjects yet. Add subjects like Mathematics, History, or Science.</string>
+    <string name="study_goals_daily">Daily Study Goal</string>
+    <string name="study_goals_weekly">Weekly Study Goal</string>
+    <string name="study_goals_completed">Completed Sessions Today</string>
+    <string name="study_goals_streak">Current Study Streak</string>
+    <string name="study_goals_break_reminder">Break Reminders</string>
+    <string name="study_goals_break_desc">Notify when a focus block finishes and it is time to rest.</string>
+    <string name="study_countdown_minutes">Countdown minutes</string>
+    <string name="study_pomo_25_5">25 / 5</string>
+    <string name="study_pomo_50_10">50 / 10</string>
+    <string name="study_pomo_custom">Custom</string>
+    <string name="study_pomo_work_min">Focus (min)</string>
+    <string name="study_pomo_break_min">Break (min)</string>
+    <string name="study_recent_sessions">Recent Sessions</string>
+    <string name="study_no_sessions">No saved study sessions yet.</string>
+    <string name="study_save">Save</string>
+    <string name="study_saved_toast">Study session saved</string>
+
+    <!-- Reports -->
+    <string name="reports_title">Reports</string>
+    <string name="reports_tab_screen">Screen Time</string>
+    <string name="reports_tab_study">Study</string>
+    <string name="reports_tab_insights">Insights</string>
+    <string name="range_today">Today</string>
+    <string name="range_7d">7 Days</string>
+    <string name="range_30d">30 Days</string>
+    <string name="range_custom">Custom</string>
+    <string name="reports_weekly_screen_time">Screen Time Trend</string>
+    <string name="reports_daily_average">Daily Average</string>
+    <string name="reports_total">Total</string>
+    <string name="reports_study_vs_screen">Study vs Screen</string>
+    <string name="reports_most_used_apps">Most Used Apps</string>
+    <string name="reports_study_trend">Study Progress</string>
+    <string name="reports_subject_breakdown">Subject-wise Study Time</string>
+    <string name="reports_unlocks">Phone Unlocks</string>
+    <string name="reports_launches_format">%d launches</string>
+    <string name="reports_consistency">Daily Consistency</string>
+    <string name="reports_improvement">Period Comparison</string>
+    <string name="reports_focus_score_title">Transparent Focus Score</string>
+    <string name="reports_score_goal">Study Goal (45 pts)</string>
+    <string name="reports_score_screen">Screen Discipline (35 pts)</string>
+    <string name="reports_score_consistency">7-Day Consistency (20 pts)</string>
+    <string name="reports_score_formula">Score = Study Goal % × 45 + Screen Discipline × 35 + 7-Day Study Consistency × 20. No hidden weights.</string>
+    <string name="reports_no_data">No records found for this date range.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="theme_amoled">Dark (AMOLED)</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी</string>
+    <string name="settings_screen_time">Screen-Time Settings</string>
+    <string name="settings_study">Study Settings</string>
+    <string name="settings_app_control">App Control Settings</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_data">Data Management</string>
+    <string name="settings_about">About Study Tracker</string>
+    <string name="settings_daily_limit">Global Daily Screen-Time Limit</string>
+    <string name="settings_warn_80">80% Warning Alert</string>
+    <string name="settings_warn_90">90% Warning Alert</string>
+    <string name="settings_warn_100">100% Limit Alert</string>
+    <string name="settings_restrict_global">Restrict non-essential apps at daily limit</string>
+    <string name="settings_reset_hour">Daily Reset Hour</string>
+    <string name="settings_default_study_min">Default Study Duration</string>
+    <string name="settings_daily_study_goal">Daily Study Goal</string>
+    <string name="settings_weekly_study_goal">Weekly Study Goal</string>
+    <string name="settings_pomo_defaults">Pomodoro Intervals</string>
+    <string name="settings_usage_access">Usage Access</string>
+    <string name="settings_overlay_perm">Display Over Other Apps</string>
+    <string name="settings_notification_perm">Notification Permission</string>
+    <string name="settings_battery_opt">Battery Optimization</string>
+    <string name="settings_battery_tip">OnePlus / OxygenOS tip: set battery usage to Unrestricted and allow auto-launch so Study Focus protection stays active in the background.</string>
+    <string name="settings_open_app_info">Open App Info</string>
+    <string name="settings_export_json">Export JSON Backup</string>
+    <string name="settings_import_json">Import JSON Backup</string>
+    <string name="settings_export_csv">Export Reports CSV</string>
+    <string name="settings_import_success_format">Imported %d records safely.</string>
+    <string name="settings_import_invalid">Invalid backup file. No data was modified.</string>
+    <string name="settings_export_success">Export saved successfully.</string>
+    <string name="settings_export_failed">Export failed. Please try again.</string>
+    <string name="settings_privacy_note" formatted="false">All data stays 100% offline on your device. No accounts, no cloud servers, no ads, and no screen-content reading.</string>
+    <string name="settings_limitations_note">Technical note: Banking-safe foreground blocking uses Usage Access + Display Over Other Apps (zero Accessibility permission). Brief sub-second flashes, Settings, force-stop, or OEM battery killers may bypass restrictions without Device Owner or root.</string>
+    <string name="settings_version_format">Version %s</string>
+    <string name="settings_reset_data">Clear All Data</string>
+    <string name="settings_reset_data_confirm">This permanently deletes all study sessions, subjects, app limits, and saved usage history on this device. This cannot be undone.</string>
+    <string name="settings_custom">Custom</string>
+    <string name="settings_hours_format">%d hr</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_welcome_title">Take Control of Your Study Time</string>
+    <string name="onboard_welcome_desc" formatted="false">Track real screen time, set strict app limits, run focused study sessions, and build lasting habits — 100% offline.</string>
+    <string name="onboard_perm_usage_title">Usage Access</string>
+    <string name="onboard_perm_usage_desc">Reads app usage durations and launch counts to power your dashboard, limits, and historical reports.</string>
+    <string name="onboard_perm_overlay_title">Display Over Other Apps</string>
+    <string name="onboard_perm_overlay_desc">Lets Study Tracker show the focus lock screen when you open a blocked app. Zero Accessibility permission — 100% safe for BHIM UPI &amp; banking apps.</string>
+    <string name="onboard_perm_notif_title">Notifications</string>
+    <string name="onboard_perm_notif_desc" formatted="false">Delivers 80%/90%/100% screen-time alerts, break reminders, and session completion notices.</string>
+    <string name="onboard_get_started">Get Started</string>
+    <string name="onboard_continue">Continue</string>
+    <string name="onboard_skip">Skip for Now</string>
+
+    <!-- Audit additions -->
+    <string name="study_subject_stats_format">Today: %1$s • Goal: %2$s • Total: %3$s</string>
+    <string name="study_subject_duplicate_error">A subject with this name already exists.</string>
+    <string name="reports_goal_completion">Goal Completion</string>
+
+    <!-- Notification Channels & Messages -->
+    <string name="ch_usage_alerts">Usage Alerts</string>
+    <string name="ch_study_timers">Study Timers</string>
+    <string name="ch_focus_mode">Focus Mode</string>
+    <string name="notif_global_warn_title">Screen-Time Alert (%d%%)</string>
+    <string name="notif_global_warn_body">You have used %1$s of your %2$s daily limit.</string>
+    <string name="notif_global_done_title">Daily Screen-Time Limit Reached</string>
+    <string name="notif_global_done_body">You reached your %s daily screen-time limit.</string>
+    <string name="notif_app_warn_title">%1$s Limit Alert (%2$d%%)</string>
+    <string name="notif_app_warn_body">%1$s used today: %2$s of %3$s limit.</string>
+    <string name="notif_app_done_title">%s Daily Limit Reached</string>
+    <string name="notif_app_done_body">Your daily limit of %s is complete.</string>
+    <string name="notif_study_done_title">Study Session Complete</string>
+    <string name="notif_study_done_body">Great work! You studied for %s.</string>
+    <string name="notif_break_title">Time for a Break</string>
+    <string name="notif_break_body">Focus block complete. Take a short %d-minute break.</string>
+    <string name="notif_goal_done_title">Daily Study Goal Achieved!</string>
+    <string name="notif_goal_done_body">You hit your %s daily study goal today.</string>
+    <string name="notif_focus_active_title">Strict Study Mode Active</string>
+    <string name="notif_focus_active_body">Ends at %s. Stay focused!</string>
+    <string name="notif_limit_guard_title">App Limit Protection Active</string>
+    <string name="notif_limit_guard_body">Banking-safe focus guard is monitoring your strict daily limits.</string>
+    <string name="notif_focus_done_title">Focus Session Complete</string>
+    <string name="notif_focus_done_body">Well done! Apps are unlocked now.</string>
+
+    <!-- Misc -->
+    <string name="apply">Apply</string>
+    <string name="done">Done</string>
+    <string name="close">Close</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="minutes_short">%dm</string>
+    <string name="hours_minutes_short">%1$dh %2$dm</string>
+</resources>
